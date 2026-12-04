@@ -3,47 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<!-- ブラウザのタブや、リンクを共有したときに出る名前（ページ上には表示されない） -->
 <title>fei2ui</title>
 <style>
-  :root { --bg: #ffffff; --text: #111111; --line: #bbbbbb; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #111111; --text: #e6e6e6; --line: #555555; }
+  :root {
+    color-scheme: light dark;
+    background: light-dark(#ecebe7, #1e1e1e);
+    color: light-dark(#3a3a3a, #c8c8c4);
+    font: 17px/1.8 system-ui, sans-serif;
   }
-  * { margin: 0; padding: 0; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font: 17px/1.8 system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
-    max-width: 34rem;
-    margin: 0 auto;
-    padding: 18vh 24px 48px;
-  }
-  ul { list-style: none; }
+  body { max-width: 34rem; margin: 18vh auto; padding: 0 24px; }
   a {
-    display: inline-block;
-    padding: 8px 2em 8px 0; /* 見た目は文字だけ、指で押せる範囲は広めに確保 */
+    display: block;
+    width: fit-content;
+    padding: 8px 2em 8px 0;
     color: inherit;
-    text-decoration: underline;
-    text-decoration-color: var(--line);
-    text-decoration-thickness: 1px;
     text-underline-offset: 5px;
+    text-decoration-color: light-dark(#b0aea8, #555);
   }
-  a:hover { text-decoration-color: currentColor; }
-  a:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
 </style>
 </head>
 <body>
-
-  <ul>
-    <li><a href="https://x.com/krgmnkk">X</a></li>
-    <li><a href="https://www.instagram.com/fei2ui">Instagram</a></li>
-    <li><a href="https://discord.gg/PzTrHBxQ">Discord</a></li>
-    <li><a href="https://youtube.com/@fei2ui">YouTube</a></li>
-    <li><a href="https://steamcommunity.com/id/mhisui/">Steam</a></li>
-    <li><a href="https://stats.fm/hisui">stats.fm</a></li>
-  </ul>
-
+<a href="https://x.com/krgmnkk">X</a>
+<a href="https://www.instagram.com/fei2ui">Instagram</a>
+<a href="https://discord.gg/PzTrHBxQ">Discord</a>
+<a href="https://youtube.com/@fei2ui">YouTube</a>
+<a href="https://steamcommunity.com/id/mhisui/">Steam</a>
+<a href="https://stats.fm/hisui">stats.fm</a>
 </body>
 </html>
